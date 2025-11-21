@@ -1,0 +1,101 @@
+:root {
+  /* Premium Color Palette */
+  --primary: #0f2c59;
+  /* Deep Navy Blue */
+  --primary-light: #1d4ed8;
+  --secondary: #dac0a3;
+  /* Soft Gold/Beige */
+  --secondary-dark: #bfa180;
+  --accent: #eadbc8;
+  /* Lighter Beige */
+
+  --background: #f8f9fa;
+  /* Very Light Gray */
+  --foreground: #1a1a1a;
+  /* Almost Black */
+
+  --muted: #6c757d;
+  --border: #dee2e6;
+
+  --card-bg: #ffffff;
+  --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+  --container-width: 1200px;
+  --radius: 0.5rem;
+}
+
+/* Removed Dark Mode Support */
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  direction: rtl;
+  /* Enforce RTL */
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-rubik), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Utility Classes */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-dark);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--secondary);
+}

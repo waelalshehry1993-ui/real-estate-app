@@ -1,0 +1,100 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.tableContainer {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    text-align: right;
+    padding: 1rem;
+    background-color: #f8fafc;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.propertyInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.thumbnail {
+    width: 60px;
+    height: 40px;
+    background-color: #e2e8f0;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.propertyName {
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.propertyLocation {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.price {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.actionBtn {
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.editBtn {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+.deleteBtn {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.actionBtn:hover {
+    opacity: 0.8;
+}
